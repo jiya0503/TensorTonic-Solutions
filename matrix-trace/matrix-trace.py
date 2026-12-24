@@ -8,7 +8,5 @@ def matrix_trace(A: list) -> float:
     sum = 0
     m,n = A.shape
     for i in range(m):
-        for j in range(n):
-            if i == j:
-                sum += A[i][j]
+                sum += A[i][i]
     return float(sum)
