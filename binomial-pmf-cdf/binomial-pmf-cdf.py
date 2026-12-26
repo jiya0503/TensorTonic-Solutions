@@ -9,8 +9,8 @@ def binomial_pmf_cdf(n: int, p: float, k: int) -> dict:
     """
     Returns a dictionary with pmf and cdf.
     """
-    cmf = (factorial(n)/(factorial(n-k)*factorial(k)))* (p**k)*((1-p)**(n-k))
-    sum = 0
-    for i in range(k+1):
-        sum += (factorial(n)/(factorial(n-i)*factorial(i)))* (p**i)*((1-p)**(n-i))
-    return {"pmf" : cmf, "cdf" : sum}
+    pmf = math.comb(n, k) * p**k * (1-p)**(n-k)
+    cdf = 0
+    for i in range(0,k+1):
+        cdf += math.comb(n, i) * p**i * (1-p)**(n-i)
+    return {"pmf" : float(pmf), "cdf" : float(cdf)}
