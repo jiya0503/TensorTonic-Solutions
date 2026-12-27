@@ -4,7 +4,6 @@ def frequency_encoding(values: list) -> list:
     Returns the relative frequency of every input value.
     """
     count = 0
-    values = np.asarray(values)
     values_1 = sorted(values)
     output = {}
     for i,key in enumerate(values_1):
