@@ -10,7 +10,4 @@ def ordinal_encoding(values: list, ordering: list) -> list:
     for val in ordering:
         dict[val] = i
         i+=1
-    ans = []
-    for j in values:
-        ans.append(dict[j])
-    return ans
+    return [dict[val] for val in values]
