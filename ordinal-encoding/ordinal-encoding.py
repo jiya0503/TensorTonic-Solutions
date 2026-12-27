@@ -5,7 +5,6 @@ def ordinal_encoding(values: list, ordering: list) -> list:
     """
     i=0
     dict = {}
-    for val in ordering:
+    for i,val in enumerate(ordering):
         dict[val] = i
-        i+=1
     return [dict[val] for val in values]
