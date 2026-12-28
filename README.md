@@ -44,6 +44,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Polynomial Features](https://www.tensortonic.com/problems/polynomial-features?utm_source=github&utm_medium=community&utm_campaign=solutions) | Expand numeric inputs into polynomial features through a specified degree using deterministic column ordering. |
 | [Sample Variance & Standard Deviation](https://www.tensortonic.com/problems/sample-var-std?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. |
 | [Target Encoding](https://www.tensortonic.com/problems/target-encoding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Encode each categorical value with the mean target observed for its category while preserving row order. |
+| [Time-Based Split with a Gap](https://www.tensortonic.com/problems/time-based-split-with-gap?utm_source=github&utm_medium=community&utm_campaign=solutions) | Split rows into training and validation sets along time, with a gap after the cutoff so labels cannot leak across it. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/jiyayadav?utm_source=github&utm_medium=community&utm_campaign=solutions)
